@@ -97,42 +97,6 @@ export const NAV_LINKS: NavLinkItem[] = [
 ];
 
 // ----------------------------------------------------------------------------
-// SECTION 2: DARK HERO ("REIMAGINED COMFORT")
-// ----------------------------------------------------------------------------
-export const HERO_FEATURE_IMAGE_URL = '/hero.jpg';
-
-export const DARK_HERO_COPY = {
-  headlineLine1: 'REIMAGINED',
-  headlineLine2: 'COMFORT',
-  subtext:
-    'Built for Every Move, Every Outfit. And Every Move Looks Up And Shows Vibe.',
-  tags: ['Comfort', 'Style', 'Trendy'] as const,
-  defaultActiveTag: 'Style' as const,
-  leftOverlayLine1: 'Comfort Evolved',
-  leftOverlayLine2: 'Style Perfected.',
-  rightOverlayTitle: 'Flash Drop 25%',
-  rightOverlaySubtitle: 'Our All New Arrival',
-  ratingText: '4.8/5 From 12,000+ Customers',
-  scrollLabel: 'Scroll To Explore',
-  heroAlt:
-    'Young woman in a black cropped long-sleeve and grey baggy sweatpants leaning against a giant brown suede sneaker with three white stripes and a caramel gum sole',
-  avatars: [
-    {
-      src: '/src/assets/images/hero_avatar_1.jpg',
-      alt: 'Thrift Kicks customer wearing an orange cap',
-    },
-    {
-      src: '/src/assets/images/hero_avatar_2.jpg',
-      alt: 'Smiling Thrift Kicks customer in yellow jacket',
-    },
-    {
-      src: '/src/assets/images/hero_avatar_3.jpg',
-      alt: 'Happy Thrift Kicks community member',
-    },
-  ],
-};
-
-// ----------------------------------------------------------------------------
 // SECTION 3: LIGHT HERO ("Not Just Shoes A Lifestyle")
 // ----------------------------------------------------------------------------
 export const LIGHT_HERO_COPY = {

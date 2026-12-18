@@ -8,61 +8,40 @@ export default function Hero() {
 
   return (
     <section id="hero" className="relative w-full overflow-hidden bg-[#0A0A0A]">
-      {/* Poster: 2:3 ratio, full width on mobile, centered on larger screens */}
+      {/* Poster: aspect ratio 704:980, full width on mobile, centered on larger screens */}
       <div
-        className="relative mx-auto aspect-[2/3] w-full max-w-[560px]"
+        className="relative mx-auto w-full max-w-[600px]"
         style={{
+          aspectRatio: "704 / 980",
           WebkitMaskImage:
-            "linear-gradient(to right, transparent 0%, black 6%, black 94%, transparent 100%)",
+            "linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%)",
           maskImage:
-            "linear-gradient(to right, transparent 0%, black 6%, black 94%, transparent 100%)",
+            "linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%)",
         }}
       >
         <img
           src="/hero-poster.png"
-          alt="Reimagined Comfort: a man in a black hoodie leaning on a giant brown suede sneaker. Flash Drop 25% on our all new arrivals."
+          alt="Thrift Kicks: pre-loved, premium quality sneakers. Black and white low-top sneakers leaning on a dark concrete wall."
           className="absolute inset-0 h-full w-full select-none object-cover"
           draggable={false}
           fetchPriority="high"
         />
 
         {/* SEO / screen-reader text (invisible) */}
-        <h1 className="sr-only">Reimagined Comfort</h1>
+        <h1 className="sr-only">Thrift Kicks</h1>
         <p className="sr-only">
-          Built for Every Move, Every Outfit. And Every Move Looks Up And Shows Vibe.
-          Flash Drop 25%. Our All New Arrival. 4.8/5 From 12,000+ Customers.
+          Pre-loved, premium quality. Step into style with iconic sneakers,
+          pre-loved and full of character. Trusted Quality. Sustainable Choice.
+          Timeless Style.
         </p>
 
-        {/* Invisible clickable areas over the baked-in pills */}
+        {/* Invisible clickable area over the baked-in "Shop Now" button */}
         <a
           href="#shop"
           onClick={scrollToShop}
-          aria-label="Shop Comfort"
+          aria-label="Shop Now"
           className="absolute rounded-full transition active:scale-95"
-          style={{ left: "6.8%", top: "32.5%", width: "17.6%", height: "4.9%" }}
-        />
-        <a
-          href="#shop"
-          onClick={scrollToShop}
-          aria-label="Shop Style"
-          className="absolute rounded-full transition active:scale-95"
-          style={{ left: "25.9%", top: "32.5%", width: "15.8%", height: "4.9%" }}
-        />
-        <a
-          href="#shop"
-          onClick={scrollToShop}
-          aria-label="Shop Trendy"
-          className="absolute rounded-full transition active:scale-95"
-          style={{ left: "43.1%", top: "32.5%", width: "15.8%", height: "4.9%" }}
-        />
-
-        {/* Scroll To Explore */}
-        <a
-          href="#shop"
-          onClick={scrollToShop}
-          aria-label="Scroll to explore"
-          className="absolute rounded-full transition active:scale-95"
-          style={{ left: "72%", top: "88.5%", width: "23%", height: "9%" }}
+          style={{ left: "5.7%", top: "49.4%", width: "27.4%", height: "5.9%" }}
         />
       </div>
     </section>
